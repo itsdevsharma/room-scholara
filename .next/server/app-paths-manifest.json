@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/blogs/[id]/route": "app/api/blogs/[id]/route.js",
+  "/api/blogs/route": "app/api/blogs/route.js",
+  "/api/payment/create-order/route": "app/api/payment/create-order/route.js",
+  "/api/payment/verify/route": "app/api/payment/verify/route.js",
+  "/api/blogs/slug/[slug]/route": "app/api/blogs/slug/[slug]/route.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/admin/page": "app/admin/page.js",
+  "/page": "app/page.js",
+  "/pricing/page": "app/pricing/page.js",
+  "/blogs/[slug]/page": "app/blogs/[slug]/page.js",
+  "/blogs/page": "app/blogs/page.js"
+}

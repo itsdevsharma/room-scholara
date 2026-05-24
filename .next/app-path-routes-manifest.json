@@ -1,0 +1,15 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/blogs/[id]/route": "/api/blogs/[id]",
+  "/api/blogs/route": "/api/blogs",
+  "/api/payment/create-order/route": "/api/payment/create-order",
+  "/api/payment/verify/route": "/api/payment/verify",
+  "/api/blogs/slug/[slug]/route": "/api/blogs/slug/[slug]",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/admin/page": "/admin",
+  "/page": "/",
+  "/pricing/page": "/pricing",
+  "/blogs/[slug]/page": "/blogs/[slug]",
+  "/blogs/page": "/blogs"
+}

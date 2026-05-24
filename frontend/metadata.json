@@ -1,0 +1,6 @@
+{
+  "name": "Room Scholars",
+  "description": "Room Scholars is a premium student accommodation platform offering modern, fully-furnished stays in prime London locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
