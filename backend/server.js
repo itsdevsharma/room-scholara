@@ -75,6 +75,14 @@ app.get("/api/properties", (_req, res) => {
   res.json({ data: properties });
 });
 
+app.get("/", (_req, res) => {
+  res.json({
+    ok: true,
+    message: "Room Scholars backend is running",
+    endpoints: ["/api/health", "/api/properties"]
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Backend running at http://localhost:${PORT}`);
 });
